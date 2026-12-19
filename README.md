@@ -21,4 +21,6 @@ sh install.sh --base-url https://vulkill-cli-downloads.dytredline.chatgpt.site/c
 
 The installer checks the Minisign signature and binary SHA-256, then verifies Apple code signing on macOS. Download and inspect the script before running it. GitHub release asset URLs redirect and are not suitable as `--base-url`.
 
+**Known 1.2.0 limitation:** Do not use `--no-snippets` for a full source scan. In this version it replaces file contents with placeholders before upload, so source analysis cannot inspect the real code. The normal scan keeps the default sensitive-file exclusions. Check each report's completed, skipped, and failed controls before treating it as coverage evidence.
+
 This repository publishes release artifacts and verification material. The CLI source is not published here.
