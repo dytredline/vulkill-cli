@@ -13,6 +13,8 @@ The CLI also supports JSON and SARIF reports, Watchtower monitoring, and package
 - Windows 1.2.2: Microsoft Store package is a private draft; there is no direct Windows download.
 - Homebrew 1.2.2: formula publication is pending. The existing public tap still points to an older version.
 
+Install `minisign` with your system package manager before running the installer. Confirm it is available with `command -v minisign`; the installer stops if signature verification is unavailable.
+
 Download and inspect the installer before running it:
 
 ```sh
